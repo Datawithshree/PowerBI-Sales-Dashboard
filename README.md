@@ -50,4 +50,4 @@ This interactive Power BI project analyzes sales, product performance, advertisi
 - `https://github.com/Datawithshree/PowerBI-Sales-Dashboard/blob/main/cosmetic_customer_orders.csv` – Raw dataset file
 - `https://github.com/Datawithshree/PowerBI-Sales-Dashboard/blob/main/cosmetic_product_ads_data.csv` – Raw dataset file
 - `https://github.com/Datawithshree/PowerBI-Sales-Dashboard/blob/main/Project%201%20Shree.pbix` – Power BI source file
-- - `Screenshots/` – Individual images of all dashboard pages
+- `https://github.com/Datawithshree/PowerBI-Sales-Dashboard/blob/main/Cosmetic-Sales-Dashboard.png` – Individual images of all dashboard pages
