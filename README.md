@@ -47,8 +47,7 @@ This interactive Power BI project analyzes sales, product performance, advertisi
 - **Marketing Funnel:** Average campaign impressions are 256.25K, generating 10.29K clicks and 2.51K conversions.
 
 ## 📁 Files Included
-- `Project_1_Shree_Dashboard.pdf` – Full 7-page dashboard report PDF
-- `Screenshots/` – Individual images of all dashboard pages
 - `https://github.com/Datawithshree/PowerBI-Sales-Dashboard/blob/main/cosmetic_customer_orders.csv` – Raw dataset file
 - `https://github.com/Datawithshree/PowerBI-Sales-Dashboard/blob/main/cosmetic_product_ads_data.csv` – Raw dataset file
 - `https://github.com/Datawithshree/PowerBI-Sales-Dashboard/blob/main/Project%201%20Shree.pbix` – Power BI source file
+- - `Screenshots/` – Individual images of all dashboard pages
