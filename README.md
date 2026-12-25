@@ -50,4 +50,4 @@ This interactive Power BI project analyzes sales, product performance, advertisi
 - `Project_1_Shree_Dashboard.pdf` – Full 7-page dashboard report PDF
 - `Screenshots/` – Individual images of all dashboard pages
 - `Dataset/` – Raw dataset file
-- `*.pbix` – Power BI source file
+- `https://github.com/Datawithshree/PowerBI-Sales-Dashboard/blob/main/Project%201%20Shree.pbix` – Power BI source file
